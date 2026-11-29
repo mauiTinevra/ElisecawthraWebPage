@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cawthra House | Guest services</title>
+<meta name="description" content="Cawthra House is a founder-led private residence management and concierge company for homeowners in Flagstaff, Arizona.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C9B58B' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/cormorant-500.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Marcellus'; src: url('/fonts/marcellus.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-500-italic.woff2') format('woff2'); font-weight: 500; font-style: italic; font-display: swap; }
+:root { --black: #000; --cream: #f3ecdd; --gold: #c9b58b; --display: 'Marcellus', 'Times New Roman', serif; --body: 'Cormorant Garamond', Georgia, serif; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-family: var(--body); font-weight: 500; font-size: 21px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+p { text-wrap: pretty; }
+h1, h2 { text-wrap: balance; }
+a { color: inherit; }
+ul, ol { list-style: none; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+h1, h2, h3, .wordmark, .btn, .nav, .sign, .label { font-family: var(--display); font-weight: 400; text-transform: uppercase; }
+.wordmark { letter-spacing: 0.16em; text-decoration: none; white-space: nowrap; }
+.btn { display: inline-block; padding: 16px 30px; background: var(--gold); border: 1px solid var(--gold); color: var(--black); font-size: 14px; letter-spacing: 0.18em; text-decoration: none; transition: background .2s, color .2s; }
+.btn:hover { background: transparent; color: var(--gold); }
+.nav a { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.nav a:hover { color: var(--gold); }
+.portrait { position: relative; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; }
+.portrait .monogram { font-family: var(--display); font-size: 60px; letter-spacing: .12em; }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { background: var(--cream); color: var(--black); }
+.side { position: fixed; inset: 0 auto 0 0; width: 300px; background: var(--black); color: var(--cream); display: flex; flex-direction: column; padding: 32px 36px; }
+.side .wordmark { font-size: 19px; line-height: 1.5; white-space: normal; }
+.side .tag { margin-top: 10px; font-size: 18px; color: rgba(243,236,221,.75); }
+.side .nav { display: flex; flex-direction: column; margin-top: 44px; font-size: 13px; letter-spacing: .18em; }
+.side .nav .n-contact { color: var(--gold); }
+.side .reach { margin-top: auto; font-size: 18px; color: rgba(243,236,221,.8); }
+.side .reach .btn { margin-bottom: 14px; padding: 14px 22px; }
+.side .reach a.tel { text-decoration: none; display: inline-flex; min-height: 44px; align-items: center; }
+.side .reach a.tel:hover { color: var(--gold); }
+.main { margin-left: 300px; }
+.hero { position: relative; isolation: isolate; height: min(78svh, 720px); background: #1c1a16; display: flex; align-items: flex-end; }
+.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.75) 100%); }
+.hero h1 { color: var(--cream); font-size: clamp(28px, 4vw, 54px); line-height: 1.18; letter-spacing: .07em; max-width: 14em; padding: 0 clamp(24px, 5vw, 72px) clamp(36px, 5vw, 64px); }
+.in { max-width: 860px; padding: 0 clamp(24px, 5vw, 72px); }
+section.sec { padding: clamp(52px, 6vw, 84px) 0; border-bottom: 1px solid rgba(0,0,0,.14); }
+.lede { font-size: clamp(22px, 2vw, 26px); }
+.intro { font-style: italic; font-size: clamp(25px, 2.8vw, 34px); line-height: 1.32; margin-top: 18px; color: rgba(0,0,0,.74); }
+h2 { font-size: clamp(20px, 2vw, 26px); letter-spacing: .16em; margin-bottom: 26px; }
+h3 { font-size: 16px; letter-spacing: .14em; }
+.menu li { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: 28px; padding: 16px 0; border-top: 1px solid rgba(0,0,0,.14); }
+.menu li:first-child { border-top: 0; padding-top: 0; }
+.menu p { color: rgba(0,0,0,.74); }
+.founder { display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: start; }
+.portrait { width: 220px; background: rgba(0,0,0,.05); border: 1px solid rgba(0,0,0,.14); }
+.monogram { color: rgba(0,0,0,.22); font-size: 44px; }
+.lead { font-size: clamp(23px, 2.2vw, 28px); line-height: 1.34; }
+.body { margin-top: 1em; color: rgba(0,0,0,.74); }
+.sign { margin-top: 1.4em; font-size: 16px; letter-spacing: .16em; }
+.sign span { display: block; font-family: var(--body); text-transform: none; letter-spacing: 0; font-style: italic; font-size: 19px; color: rgba(0,0,0,.74); }
+.contact p { color: rgba(0,0,0,.74); max-width: 30em; }
+.contact .btn { margin-top: 26px; }
+.contact .btn:hover { color: var(--black); border-color: var(--black); }
+.call { margin-top: 16px; }
+.call a { text-decoration: none; border-bottom: 1px solid rgba(0,0,0,.3); }
+.foot { font-size: 18px; color: rgba(0,0,0,.74); }
+.foot-in { display: none; }
+.foot-base { padding: 24px clamp(24px, 5vw, 72px) 32px; display: flex; flex-wrap: wrap; gap: 4px 28px; justify-content: space-between; font-size: 16px; }
+.foot-base a { text-decoration: none; }
+@media (max-width: 900px) {
+  .side { position: static; width: auto; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 14px 20px; gap: 6px 16px; }
+  .side .tag, .side .reach { display: none; }
+  .side .wordmark { font-size: 16px; white-space: nowrap; }
+  .side .nav { flex-direction: row; margin: 0; gap: 16px; font-size: 12px; letter-spacing: .12em; }
+  .side .nav .n-hide, .side .nav .n-hide2 { display: none; }
+  .main { margin-left: 0; }
+  .hero { height: 62svh; }
+  .menu li, .founder { grid-template-columns: 1fr; gap: 6px; }
+  .founder { gap: 24px; }
+  .portrait { width: 200px; }
+  .foot-in { display: grid; padding: 36px 24px 8px; background: var(--black); color: rgba(243,236,221,.8); gap: 20px; }
+  .foot .wordmark { color: var(--cream); font-size: 16px; }
+  .foot-in p { margin-top: 8px; }
+  .foot .label { font-size: 13px; letter-spacing: .18em; color: var(--cream); }
+  .foot li a { display: inline-block; padding: 8px 0; text-decoration: none; }
+  .foot-base { background: var(--black); color: rgba(243,236,221,.8); padding: 18px 24px 28px; }
+  body { font-size: 20px; }
+}
+</style>
+</head>
+<body>
+
+<aside class="side" id="top">
+  <a class="wordmark" href="#top">Cawthra House</a>
+  <p class="tag">Residence management and concierge, Flagstaff, Arizona</p>
+  <nav class="nav " aria-label="Main"><a href="#services">Services</a><a class="n-hide" href="#approach">Approach</a><a class="n-hide2" href="#founder">Founder</a><a class="n-contact" href="#contact">Contact</a></nav>
+  <div class="reach"><a class="btn" href="mailto:elisecawthra@gmail.com?subject=Cawthra%20House%20inquiry">Email us</a><br><a class="tel" href="tel:+15128264001">(512) 826-4001</a></div>
+</aside>
+<div class="main">
+  <header class="hero"><img class="photo" alt="A modern mountain lodge among tall pines, with a volcanic peak beyond" src="https://images.unsplash.com/photo-1759250850335-fdb0d139b7ed?auto=format&fit=crop&q=75&w=1800" srcset="https://images.unsplash.com/photo-1759250850335-fdb0d139b7ed?auto=format&fit=crop&q=75&w=900 900w, https://images.unsplash.com/photo-1759250850335-fdb0d139b7ed?auto=format&fit=crop&q=75&w=1800 1800w" sizes="100vw" fetchpriority="high" onerror="this.remove()"><h1>Your home, personally looked after.</h1></header>
+  <main>
+    <section class="sec"><div class="in"><p class="lede">A founder-led private residence management and concierge company for homeowners in Flagstaff, Arizona.</p><p class="intro">We care for a home the way a fine hotel cares for its guests: attentively, quietly, and with the details handled before you think to ask.</p></div></section>
+    <section class="sec" id="services"><div class="in"><h2>Services</h2><ul class="menu"><li><h3>Residence management</h3><p>Care of the home itself. We look after upkeep and keep the household running to your standard, from receiving deliveries to keeping the cars running while you are away.</p></li>
+<li><h3>Vendors and projects</h3><p>We arrange the right people, schedule the work, meet them at the door and see that it is finished properly.</p></li></ul></div></section>
+    <section class="sec" id="approach"><div class="in"><h2>How it begins</h2><ol class="menu"><li><h3>Write to us</h3><p>A short note about your home and what you would like taken care of.</p></li>
+<li><h3>We meet at your home</h3><p>Elise visits to learn the house, your routines and how you like things done.</p></li>
+<li><h3>A plan for your household</h3><p>You receive a clear proposal. Nothing begins until it suits you.</p></li></ol></div></section>
+    <section class="sec" id="founder"><div class="in founder"><div class="portrait"><span class="monogram" aria-hidden="true">EC</span><img src="/images/elise.jpg" alt="Elise Cawthra, founder of Cawthra House" loading="lazy" width="680" height="850" onerror="this.remove()"></div><div><h2>Founder-led</h2><p class="lead">A home deserves the same care and courtesy as the people who live in it. That belief is why I started Cawthra House.</p><p class="body">My background is in household management and in corporate work as an executive assistant, where looking after the details for someone else is the whole job. I bring that same care, discretion and organization to every home.</p><p class="body">Cawthra House is deliberately small, so Flagstaff homeowners have one trusted person to call. You will work with me directly. I will know your home, your preferences and your standards, and I will be the one who answers.</p><p class="sign">Elise Cawthra <span>Founder</span></p></div></div></section>
+    <section class="sec contact" id="contact"><div class="in"><h2>Start a conversation</h2><p>Tell us a little about your home and what you would like taken care of. Elise reads and answers every note herself.</p><a class="btn" href="mailto:elisecawthra@gmail.com?subject=Cawthra%20House%20inquiry">Email Cawthra House</a><p class="call">Or call Elise at <a href="tel:+15128264001">(512) 826-4001</a></p></div></section>
+  </main>
+  <footer class="foot"><div class="foot-in"><div><a class="wordmark" href="#top">Cawthra House</a><p>Private residence management and concierge for homeowners in Flagstaff, Arizona.</p></div><nav aria-label="Site"><p class="label">The house</p><ul><li><a href="#services">Services</a></li><li><a href="#approach">How it begins</a></li><li><a href="#founder">Founder</a></li><li><a href="#contact">Contact</a></li></ul></nav></div><div class="foot-base"><span>&copy; 2026 Cawthra House</span><span>Photo by <a href="https://unsplash.com/@macaollarzu">Macarena Ollarzú</a> on <a href="https://unsplash.com">Unsplash</a></span></div></footer>
+</div>
+
+</body>
+</html>
