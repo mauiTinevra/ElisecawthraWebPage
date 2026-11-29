@@ -119,7 +119,13 @@
     /* Founder: the portrait appears automatically once images/elise.jpg exists */
     .founder { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(20px, 4vw, 64px); align-items: start; }
     .founder h2 { margin-bottom: 0; }
-    .portrait { width: 100%; max-width: 340px; aspect-ratio: 4 / 5; height: auto; object-fit: cover; margin-top: 28px; display: block; }
+    .portrait {
+      position: relative; width: 100%; max-width: 340px; aspect-ratio: 4 / 5; margin-top: 28px;
+      background: rgba(0, 0, 0, 0.05); border: 1px solid var(--rule);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .monogram { font-family: var(--display); font-size: 64px; letter-spacing: 0.12em; color: rgba(0, 0, 0, 0.22); }
+    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .founder .lead { font-size: clamp(24px, 2.4vw, 30px); line-height: 1.32; }
     .founder p + p { margin-top: 1em; }
     .founder .body { color: var(--ink-soft); max-width: 32em; }
@@ -164,7 +170,7 @@
       .bar nav { gap: 14px; font-size: 12px; letter-spacing: 0.1em; }
       .bar nav .nav-founder { display: none; }
       .bar nav .nav-contact { padding: 0 12px; }
-      .portrait { max-width: 100%; }
+      .portrait { max-width: 260px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
@@ -241,7 +247,10 @@
       <div>
         <h2>Founder-led</h2>
         <!-- Elise's portrait: save it as images/elise.jpg (portrait orientation, about 4:5) and it appears here automatically. -->
-        <img class="portrait" src="images/elise.jpg" alt="Elise Cawthra, founder of Cawthra House" loading="lazy" width="680" height="850" onerror="this.remove()">
+        <div class="portrait">
+          <span class="monogram" aria-hidden="true">EC</span>
+          <img src="images/elise.jpg" alt="Elise Cawthra, founder of Cawthra House" loading="lazy" width="680" height="850" onerror="this.remove()">
+        </div>
       </div>
       <div>
         <p class="lead">A home deserves the same care and courtesy as the people who live in it. That belief is why I started Cawthra House.</p>
